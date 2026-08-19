@@ -25,17 +25,17 @@ I build secure, self-service platforms that help engineering teams ship faster a
 
 ## Selected work
 
-### [JobTailor](https://github.com/nandudb/JobTailor)
+### [WhyMomentum](https://whymomentum.com)
 
-A full-stack job-search assistant with AI-powered job matching, resume tailoring, cover-letter generation, application tracking, scheduled scanning, and email digests. Built with React, Azure Functions, and multiple job-provider integrations.
+An AI-powered life operating system designed and built end to end by me. WhyMomentum helps people connect goals, plans, reflection, and progress across the areas of life that matter to them.
+
+### WhyMomentum Learn
+
+An AI learning product in active development. I am building the product, architecture, and implementation end to end; the development repository is currently private.
 
 ### [AI Automation](https://github.com/nandudb/ai-automation)
 
 Experiments and reusable patterns for AI-enabled workflow automation. Documentation and architecture examples are being expanded.
-
-### [Oracle Scripts](https://github.com/nandudb/oracle-scripts)
-
-A practical collection of database administration and troubleshooting utilities developed from years of operating enterprise Oracle environments.
 
 ## Technology landscape
 
